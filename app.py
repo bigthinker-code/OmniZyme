@@ -6,7 +6,7 @@ import numpy as np
 
 st.set_page_config(page_title="OmniZyme Predictor", page_icon="🧬", layout="centered")
 
-# 1. Define the exact neural network architecture used during training
+# 1. the exact neural network architecture used during training
 class FusionMLP(nn.Module):
     def __init__(self, input_dim=1024):
         super(FusionMLP, self).__init__()
